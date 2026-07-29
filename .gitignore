@@ -1,0 +1,8 @@
+.env
+__pycache__/
+*.pyc
+mem0_data/
+.streamlit/
+*.egg-info/
+dist/
+build/

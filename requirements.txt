@@ -1,0 +1,6 @@
+streamlit
+mem0ai
+groq
+python-dotenv
+qdrant-client
+sentence-transformers
